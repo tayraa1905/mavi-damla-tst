@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mavi Damla Bilişim | Yapay Zeka Eğitimi</title>
+  <meta name="description" content="Mavi Damla Bilişim, yapay zekayı anlaşılır ve erişilebilir hale getiren eğitim ve danışmanlık şirketidir." />
+  <style>
+    :root{
+      --blue-50:#eef7ff;
+      --blue-100:#dbeeff;
+      --blue-300:#7dd3fc;
+      --blue-500:#38bdf8;
+      --blue-700:#0ea5e9;
+      --ink:#0f172a;
+      --white:#ffffff;
+    }
+
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{
+      font-family: system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,"Helvetica Neue",Arial,sans-serif;
+      color:var(--ink);
+      background: linear-gradient(180deg,var(--blue-50),var(--white));
+      overflow-x:hidden;
+    }
+
+    /* Utilities */
+    .container{max-width:1100px;margin:0 auto;padding:0 1.25rem}
+    .btn{
+      display:inline-flex;align-items:center;gap:.5rem;
+      padding:.75rem 1.1rem;border-radius:999px;border:1px solid var(--blue-300);
+      background:var(--white);color:var(--ink);text-decoration:none;font-weight:600;
+      transition:transform .2s ease, box-shadow .2s ease, background .2s ease;
+      box-shadow:0 6px 24px rgba(14,165,233,.15);
+    }
+    .btn.primary{background:linear-gradient(135deg,var(--blue-500),var(--blue-700));color:#fff;border:none}
+    .btn:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(14,165,233,.25)}
+    .badge{display:inline-block;padding:.35rem .7rem;border-radius:999px;background:var(--blue-100);color:var(--blue-700);font-weight:600}
+
+    /* Header */
+    header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.7);backdrop-filter:blur(8px);border-bottom:1px solid #e5f2ff}
+    nav{display:flex;align-items:center;justify-content:space-between;min-height:72px}
+    nav .left{display:flex;align-items:center;gap:.75rem}
+    nav img{width:40px;height:40px}
+    nav a{color:var(--ink);text-decoration:none;font-weight:600;margin-left:1rem}
+
+    /* Hero */
+    .hero{position:relative;padding:5rem 0 4rem}
+    .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center}
+    .hero h1{font-size:clamp(2rem,4vw,3.2rem);line-height:1.15;margin:.75rem 0}
+    .hero p{font-size:1.05rem;max-width:520px;color:#334155}
+    .hero .actions{margin-top:1.5rem;display:flex;gap:1rem;flex-wrap:wrap}
+    .orb{
+      position:absolute;right:-120px;top:-120px;width:360px;height:360px;border-radius:50%;
+      background:radial-gradient(circle at 30% 30%, var(--blue-300), var(--blue-700));
+      filter:blur(40px);opacity:.25;animation:float 10s ease-in-out infinite
+    }
+    @keyframes float{50%{transform:translateY(20px) translateX(-20px)}}
+
+    /* Sections */
+    section{padding:4rem 0}
+    .card{
+      background:#fff;border:1px solid #e6f2ff;border-radius:20px;padding:1.5rem;
+      box-shadow:0 20px 60px rgba(14,165,233,.12)
+    }
+    .grid{display:grid;gap:1.25rem}
+    .grid.cols-3{grid-template-columns:repeat(3,1fr)}
+    .grid.cols-2{grid-template-columns:repeat(2,1fr)}
+
+    /* About */
+    .about p{color:#334155}
+
+    /* Services */
+    .service h3{margin-bottom:.25rem}
+
+    /* Timeline */
+    .timeline{position:relative;padding-left:1.25rem}
+    .timeline:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:linear-gradient(var(--blue-300),var(--blue-700))}
+    .timeline .item{padding:0 0 1.25rem 1rem}
+
+    /* Contact */
+    .contact a{color:var(--blue-700);text-decoration:none;font-weight:600}
+
+    /* Animations on scroll */
+    .reveal{opacity:0;transform:translateY(24px);transition:all .8s ease}
+    .reveal.show{opacity:1;transform:none}
+
+    /* Footer */
+    footer{padding:2rem 0;border-top:1px solid #e6f2ff;background:#fff}
+
+    @media (max-width:900px){
+      .hero-grid{grid-template-columns:1fr}
+      .grid.cols-3{grid-template-columns:1fr}
+      .grid.cols-2{grid-template-columns:1fr}
+      nav a{margin-left:.75rem}
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <nav>
+      <div class="left">
+        <!-- Logo: assets/logo.png olarak ekleyin -->
+        <img src="assets/logo.png" alt="Mavi Damla Bilişim Logo" />
+        <strong>Mavi Damla Bilişim</strong>
+      </div>
+      <div class="right">
+        <a href="#hakkimizda">Hakkımızda</a>
+        <a href="#hizmetler">Hizmetler</a>
+        <a href="#iletisim">İletişim</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="orb"></div>
+    <div class="container hero-grid">
+      <div class="reveal">
+        <span class="badge">Artificial Intelligence Education</span>
+        <h1>Yapay zekayı <br/>anlaşılır ve erişilebilir kılıyoruz.</h1>
+        <p>Mavi Damla Bilişim, bireyler ve kurumlar için yapay zekayı doğru temellerle öğretir; pratik, etik ve sürdürülebilir çözümler sunar.</p>
+        <div class="actions">
+          <a class="btn primary" href="#hizmetler">Hizmetler</a>
+          <a class="btn" href="#iletisim">İletişime Geç</a>
+        </div>
+      </div>
+      <div class="card reveal">
+        <h3>Neden Mavi Damla?</h3>
+        <p>Akademik altyapı + sektör tecrübesi + sade anlatım.</p>
+        <ul style="margin-top:.75rem;line-height:1.8;color:#334155">
+          <li>• Temelden ileri seviyeye eğitimler</li>
+          <li>• Gerçek dünya örnekleri</li>
+          <li>• Kurumlara özel programlar</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="hakkimizda">
+    <div class="container grid cols-2">
+      <div class="card about reveal">
+        <h2>Hakkımızda</h2>
+        <p>Mavi Damla Bilişim, yapay zekayı herkes için anlaşılır kılmayı hedefleyen bir eğitim ve danışmanlık şirketidir.</p>
+        <p style="margin-top:.75rem">Şirketin kurucusu ve CEO’su <strong>Deniz Günalan</strong>, ODTÜ Bilgisayar Mühendisliği mezunu olup uzun yıllar Kanada (Toronto) merkezli uluslararası projelerde çalışmıştır. 2024 yılından bu yana Mavi Damla Bilişim’in CEO’su olarak Ayvalık’ta çalışmalarını sürdürmektedir.</p>
+      </div>
+      <div class="card reveal">
+        <h2>Profesyonel Deneyim</h2>
+        <div class="timeline">
+          <div class="item"><strong>Mavi Damla Bilişim</strong> — Founder & CEO (Kas 2024 – Günümüz)<br/>Türkiye & Kanada · Uzaktan</div>
+          <div class="item"><strong>Vedubox</strong> — Strategic Business Development Partner (Eki 2025 – Günümüz)<br/>LMS / LXP İş Ortaklığı</div>
+          <div class="item"><strong>TRIEC</strong> — Mentor for IT Professionals (2018 – Günümüz)<br/>Gönüllü Mentorluk · Kanada</div>
+          <div class="item"><strong>AI4TR</strong> — Coordinator (2024)<br/>Yapay Zekâ Gönüllü Çalışmaları</div>
+          <div class="item"><strong>KamuYZ</strong> — Çalışma Grupları Koordinatörü (2025)<br/>Kamu & Yapay Zekâ</div>
+          <div class="item"><strong>Ontario Government</strong> — DevOps Analyst / SCM Specialist (2005 – 2022)<br/>DevOps, ITIL, Release Management</div>
+          <div class="item"><strong>Halkbank</strong> — Technical Manager (1992 – 1998)<br/>Yazılım Yaşam Döngüsü & Değişiklik Yönetimi</div>
+          <div class="item"><strong>Yapı Kredi</strong> — Team Leader (1991 – 1992)</div>
+          <div class="item"><strong>BİMSA</strong> — Systems Programmer (1990 – 1991)</div>
+          <div class="item"><strong>TÜBİTAK MAM</strong> — Software Programmer (1984 – 1985)</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="hizmetler">
+    <div class="container">
+      <h2 class="reveal">Hizmetler</h2>
+      <div class="grid cols-3" style="margin-top:1rem">
+        <div class="card service reveal"><h3>AI Temel Eğitimleri</h3><p>Yapay zekaya sıfırdan başlamak isteyenler için.</p></div>
+        <div class="card service reveal"><h3>Kurumsal Eğitim</h3><p>Şirketlere özel, hedef odaklı programlar.</p></div>
+        <div class="card service reveal"><h3>Danışmanlık</h3><p>AI stratejisi, yol haritası ve uygulama.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="iletisim">
+    <div class="container grid cols-2">
+      <div class="card contact reveal">
+        <h2>İletişim</h2>
+        <p>Bizimle iletişime geçin, yapay zekayı birlikte konuşalım.</p>
+        <p style="margin-top:.75rem">📞 <a href="tel:+905310227580">0531 022 75 80</a></p>
+        <p>✉️ <a href="mailto:denizg2360@gmail.com">denizg2360@gmail.com</a></p>
+        <p>🔗 <a href="https://ca.linkedin.com/in/deniz-gunalan" target="_blank">LinkedIn Profili</a></p>
+      </div>
+      <div class="card reveal">
+        <h2>Konum</h2>
+        <p>Ayvalık, Türkiye</p>
+        <p style="margin-top:.5rem;color:#334155">Uzaktan ve yerinde eğitim seçenekleri mevcuttur.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container" style="display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap">
+    <span>© 2026 Mavi Damla Bilişim</span>
+    <span>Artificial Intelligence Education</span>
+  </div>
+</footer>
+
+<script>
+  const reveals = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => { if(e.isIntersecting) e.target.classList.add('show'); });
+  }, { threshold: .15 });
+  reveals.forEach(r => io.observe(r));
+</script>
+
+</body>
+</html>
